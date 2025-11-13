@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Retro Cafe Menü</title>
+  <style>
+    html,body { height:100%; margin:0; background:#111; }
+    .pdfwrap { width:100%; height:100vh; display:flex; align-items:center; justify-content:center; }
+    object, iframe {
+      width:100%;
+      height:100vh;
+      border:0;
+    }
+    .fallback {
+      color:#fff;
+      text-align:center;
+      padding:20px;
+      font-family:Arial, sans-serif;
+    }
+    a.button {
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 14px;
+      background:#fff;
+      color:#111;
+      text-decoration:none;
+      border-radius:6px;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="pdfwrap">
+    <!-- Öncelikle tarayıcı PDF görüntüleyicisini dene -->
+    <object data="Retro Cafe Menu.pdf" type="application/pdf">
+      <!-- object desteklenmiyorsa iframe ile dene -->
+      <iframe src="Retro Cafe Menu.pdf"></iframe>
+      <!-- Hiçbir şey çalışmazsa kullanıcıya indirme linki göster -->
+      <div class="fallback">
+        Menü görüntülenemiyor. <br/>
+        <a class="button" href="Retro Cafe Menu.pdf" target="_blank" rel="noopener">Menüyü Aç / İndir</a>
+      </div>
+    </object>
+  </div>
+</body>
+</html>
